@@ -1,0 +1,124 @@
+cat > index.html <<'HTML'
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Ferramentas OSINT & Pentest — Referência</title>
+  <style>
+    body{font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.5;margin:0;padding:0;background:#0f172a;color:#e6eef8}
+    header{background:#0b1220;padding:20px 16px;border-bottom:1px solid #1f2a44}
+    .wrap{max-width:980px;margin:24px auto;padding:16px}
+    h1{margin:0 0 8px;font-size:26px}
+    h2{color:#a8c0ff;border-left:4px solid #3b82f6;padding-left:8px;margin-top:28px}
+    .card{background:#081027;padding:12px;border-radius:8px;margin:12px 0;border:1px solid #15203a}
+    a{color:#7dd3fc;text-decoration:none}
+    a:hover{text-decoration:underline}
+    ul{margin:8px 0 12px 18px}
+    .small{font-size:13px;color:#b7c3d6}
+    footer{padding:18px;text-align:center;color:#9fb0d4;font-size:13px;border-top:1px solid #15203a;margin-top:28px}
+    nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .btn{background:#1f2937;padding:8px 12px;border-radius:6px;border:1px solid #2b3b55;color:#dbeafe}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Ferramentas OSINT & Pentest — Referência</h1>
+      <div class="small">Coleção de links e utilitários. Use apenas em testes autorizados.</div>
+      <nav>
+        <a class="btn" href="#osint">OSINT</a>
+        <a class="btn" href="#vuln">Vulnerabilidades</a>
+        <a class="btn" href="#social">Redes Sociais</a>
+        <a class="btn" href="#utils">Utilitários</a>
+        <a class="btn" href="#scanners">Scanners</a>
+        <a class="btn" href="#notes">Observações</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="osint" class="card">
+      <h2>1. Coleta de Informações (OSINT)</h2>
+      <ul>
+        <li>Hunter (encontra e-mails de domínios): <a href="https://hunter.io" target="_blank">hunter.io</a></li>
+        <li>DomainTools WHOIS: <a href="https://whois.domaintools.com" target="_blank">whois.domaintools.com</a></li>
+        <li>ICANN Lookup: <a href="https://lookup.icann.org" target="_blank">lookup.icann.org</a></li>
+        <li>DNS Angola WHOIS: <a href="https://www.dns.ao/ao/whois/" target="_blank">dns.ao whois</a></li>
+        <li>crt.sh (certificados públicos): <a href="https://crt.sh" target="_blank">crt.sh</a></li>
+        <li>DNSDumpster (mapa de subdomínios): <a href="https://dnsdumpster.com" target="_blank">dnsdumpster.com</a></li>
+        <li>LeakCheck: <a href="https://leakcheck.io" target="_blank">leakcheck.io</a></li>
+        <li>Whois geral: <a href="https://www.whois.com" target="_blank">whois.com</a></li>
+      </ul>
+    </section>
+
+    <section id="vuln" class="card">
+      <h2>2. Verificação de Vulnerabilidades / Scanners</h2>
+      <ul>
+        <li>Shodan: <a href="https://www.shodan.io" target="_blank">shodan.io</a></li>
+        <li>Pentest Tools (online): <a href="https://pentest-tools.com" target="_blank">pentest-tools.com</a></li>
+        <li>Snyk Web Scanner: <a href="https://snyk.io/test/website-scanner" target="_blank">snyk.io/test/website-scanner</a></li>
+        <li>UpGuard Webscan: <a href="https://upguard.com/webscan" target="_blank">upguard.com/webscan</a></li>
+        <li>Security Headers: <a href="https://securityheaders.com" target="_blank">securityheaders.com</a></li>
+        <li>SSL Labs (teste SSL/TLS): <a href="https://www.ssllabs.com/ssltest/" target="_blank">ssllabs.com/ssltest</a></li>
+        <li>OWASP ZAP (scan online): <a href="https://www.zaproxy.org/online-scan/" target="_blank">zaproxy.org/online-scan</a></li>
+        <li>urlscan.io (análise de comportamento): <a href="https://urlscan.io" target="_blank">urlscan.io</a></li>
+        <li>Exploit DB — Google dorks DB: <a href="https://www.exploit-db.com/google-hacking-database" target="_blank">exploit-db GHD</a></li>
+        <li>Test PHP vulnerable demo: <a href="http://testphp.vulnweb.com/" target="_blank">testphp.vulnweb.com</a></li>
+      </ul>
+    </section>
+
+    <section id="social" class="card">
+      <h2>3. Investigação de Redes Sociais / OSINT de pessoas</h2>
+      <ul>
+        <li>Maigret Web (username hunter): <a href="https://maigret.osinttools.org" target="_blank">maigret.osinttools.org</a></li>
+        <li>WhatsMyName (verifica username): <a href="https://whatsmyname.app" target="_blank">whatsmyname.app</a></li>
+        <li>NameCheckr / Namecheckup: <a href="https://namecheckr.com" target="_blank">namecheckr.com</a></li>
+        <li>Social Catfish: <a href="https://socialcatfish.com" target="_blank">socialcatfish.com</a></li>
+        <li>Have I Been Pwned (vazamentos): <a href="https://haveibeenpwned.com" target="_blank">haveibeenpwned.com</a></li>
+        <li>EmailRep (reputação de e-mail): <a href="https://emailrep.io" target="_blank">emailrep.io</a></li>
+        <li>Sync.me / Truecaller (números): <a href="https://sync.me" target="_blank">sync.me</a> · <a href="https://www.truecaller.com" target="_blank">truecaller.com</a></li>
+        <li>DeHashed (vazamentos): <a href="https://dehashed.com" target="_blank">dehashed.com</a></li>
+      </ul>
+    </section>
+
+    <section id="utils" class="card">
+      <h2>4. Utilitários & Decodificação</h2>
+      <ul>
+        <li>CyberChef: <a href="https://cyberchef.org" target="_blank">cyberchef.org</a></li>
+        <li>DCode (decodificação): <a href="https://www.dcode.fr" target="_blank">dcode.fr</a></li>
+        <li>Hashes.com: <a href="https://hashes.com/en/decrypt/hash" target="_blank">hashes.com</a></li>
+        <li>BuiltWith (tecnologias do site): <a href="https://builtwith.com" target="_blank">builtwith.com</a></li>
+        <li>VirusTotal (verificar URL): <a href="https://www.virustotal.com" target="_blank">virustotal.com</a></li>
+        <li>GF.dev (ferramentas rápidas): <a href="https://gf.dev" target="_blank">gf.dev</a></li>
+      </ul>
+    </section>
+
+    <section id="scanners" class="card">
+      <h2>5. Scanners & Observatórios</h2>
+      <ul>
+        <li>Mozilla Observatory: <a href="https://observatory.mozilla.org" target="_blank">observatory.mozilla.org</a></li>
+        <li>Snyk / Security Headers test: <a href="https://snyk.io" target="_blank">snyk.io</a></li>
+        <li>Detectify (registro): <a href="https://detectify.com" target="_blank">detectify.com</a></li>
+        <li>ImmuniWeb WebSec: <a href="https://www.immuniweb.com/websec/" target="_blank">immuniweb.com/websec</a></li>
+        <li>UpGuard Web Scan: <a href="https://www.upguard.com/webscan" target="_blank">upguard.com/webscan</a></li>
+        <li>URL Scanner / urlscan: <a href="https://urlscan.io" target="_blank">urlscan.io</a></li>
+      </ul>
+    </section>
+
+    <section id="notes" class="card">
+      <h2>Observações importantes</h2>
+      <ul>
+        <li>Use essas ferramentas apenas para fins legais e com autorização — testar sistemas alheios sem permissão é crime.</li>
+        <li>Para testes no Termux, prefira ambientes de teste: máquinas virtuais, hosts locais ou sites deliberadamente vulneráveis (ex: <a href="http://testphp.vulnweb.com/" target="_blank">testphp.vulnweb.com</a>).</li>
+        <li>Se quiser, eu posso transformar isso num site com CSS mais elaborado, ou gerar um PDF com os links.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    Criado com Termux — mantenha seguro seu token do GitHub. • Última atualização: 2025
+  </footer>
+</body>
+</html>
+HTML
